@@ -5,7 +5,7 @@ accounts:
   message: "Welcome to EazyBank accounts related prod APIs "
   contactDetails:
     name: "{cipher}df27d0b1302fd6608fd4ee2ebf400be8d17dbb199023a26a546763babecc7bf1744ee9eafa0e2651a58ee8799e826247"
-    email: "{cipher}910c6e2e2d7c8cff27ca44fd9a0ee336281b3a7cfc36bccb348d279c4b5a539dacd556af9f6984d263e32c060d0fae42"
+    email: "{cipher}1b073dab4a184eca1329f8ca1a317b5b087cc02471a143b9be17c39f3cd02bd31d20c87bf5173a3b3e939c31bf4c1561"
   onCallSupport:
     - (453) 392-4829
     - (236) 203-0384
