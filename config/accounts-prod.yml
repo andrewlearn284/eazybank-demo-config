@@ -2,7 +2,7 @@ build:
   version: "1.0"
 
 accounts:
-  message: "Welcome to EazyBank accounts related prod APIs "
+  message: "Welcome to EazyBank accounts related production APIs "
   contactDetails:
     name: "{cipher}df27d0b1302fd6608fd4ee2ebf400be8d17dbb199023a26a546763babecc7bf1744ee9eafa0e2651a58ee8799e826247"
     email: "{cipher}1b073dab4a184eca1329f8ca1a317b5b087cc02471a143b9be17c39f3cd02bd31d20c87bf5173a3b3e939c31bf4c1561"
